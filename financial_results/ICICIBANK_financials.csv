@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+ICICIBANK,01-OCT-2024,31-DEC-2024,25-JAN-2025,U,,,,,,,,,,1565990,386748,,,1179242,1179242,,,141211,2,,,,
+ICICIBANK,01-JUL-2024,30-SEP-2024,26-OCT-2024,U,,,,,,,,,,1549009,374421,,,1174588,1174588,,,140945,2,,,,
+ICICIBANK,01-APR-2024,30-JUN-2024,27-JUL-2024,U,,,,,,,,,,1469266,363355,,,1105911,1105911,,,140745,2,,,,
+ICICIBANK,01-JAN-2024,31-MAR-2024,27-APR-2024,A,,,,,,,,,,1432026,361273,,,1070753,1070753,,,140468,2,,,,
+ICICIBANK,01-OCT-2023,31-DEC-2023,20-JAN-2024,U,,,,,,,,,,1367425,340271,,,1027154,1027154,,,140318,2,,,,

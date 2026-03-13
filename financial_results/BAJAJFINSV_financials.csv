@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+BAJAJFINSV,01-OCT-2024,31-DEC-2024,30-JAN-2025,U,7082,8039,957,6584,0,0,4225,91,2268,1455,386,423,-37,1069,1069,0.1,0.1,15953,1,,,,0
+BAJAJFINSV,01-JUL-2024,30-SEP-2024,24-OCT-2024,U,121711,122714,1003,6139,0,0,4173,91,1875,116575,25818,25845,-27,90757,90757,5.7,5.6,15953,1,,,,0
+BAJAJFINSV,01-APR-2024,30-JUN-2024,25-JUL-2024,U,90911,91774,863,6030,0,0,4057,89,1884,85744,22440,22456,-16,63304,63304,4.0,3.9,15953,1,,,,0
+BAJAJFINSV,01-JAN-2024,31-MAR-2024,27-APR-2024,A,4363,5427,1064,3997,0,0,2925,88,984,1430,648,580,68,782,782,0.05,0.05,15941,1,,,,0
+BAJAJFINSV,01-OCT-2023,31-DEC-2023,30-JAN-2024,U,4940,5730,790,4993,0,0,3210,89,1694,737,298,326,-28,439,439,0.03,0.03,15926,1,,,,0

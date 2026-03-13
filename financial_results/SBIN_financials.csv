@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+SBIN,01-OCT-2024,31-DEC-2024,06-FEB-2025,U,,,,,,,,,,2263975,574831,,,1689144,1689144,,,89246,1,,,,
+SBIN,01-JUL-2024,30-SEP-2024,08-NOV-2024,U,,,,,,,,,,2478801,645657,,,1833144,1833144,,,89246,1,,,,
+SBIN,01-APR-2024,30-JUN-2024,03-AUG-2024,U,,,,,,,,,,2299916,596400,,,1703516,1703516,,,89246,1,,,,
+SBIN,01-JAN-2024,31-MAR-2024,09-MAY-2024,A,,,,,,,,,,2713777,643942,,,2069835,2069835,,,89246,1,,,,
+SBIN,01-OCT-2023,31-DEC-2023,03-FEB-2024,U,,,,,,,,,,1254823,338427,,,916396,916396,,,89246,1,,,,

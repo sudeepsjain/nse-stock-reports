@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+ETERNAL,01-OCT-2024,31-DEC-2024,20-JAN-2025,U,222600,253700,31100,196300,0,0,33300,2700,159900,57400,8000,8000,0,49400,49400,0.56,0.54,90600,1,,,,400
+ETERNAL,01-JUL-2024,30-SEP-2024,22-OCT-2024,U,215100,242000,26900,192300,0,0,31100,2200,158600,49700,7600,7600,0,42100,42100,0.48,0.47,87200,1,,,,400
+ETERNAL,01-APR-2024,30-JUN-2024,01-AUG-2024,U,204800,232700,27900,185400,0,0,28200,1900,154900,47000,0,0,0,47000,47000,0.54,0.52,87000,1,,,,400
+ETERNAL,01-JAN-2024,31-MAR-2024,13-MAY-2024,A,182400,209300,26900,165800,0,0,25900,1900,137500,39600,0,0,0,39600,39600,0.46,0.44,86800,1,,,,400
+ETERNAL,01-OCT-2023,31-DEC-2023,08-FEB-2024,U,178200,201800,23600,163300,0,400,25100,1900,135500,38500,100,100,0,38400,38400,0.45,0.43,85700,1,,,,500

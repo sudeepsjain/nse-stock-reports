@@ -1,0 +1,6 @@
+kiteconnect
+python-dotenv
+pandas
+numpy
+cloudscraper
+openpyxl

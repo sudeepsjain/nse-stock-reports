@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.access_token
+historical_data/
+financial_results/
+trend_results/

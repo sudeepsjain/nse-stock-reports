@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+HDFCBANK,01-OCT-2024,31-DEC-2024,23-JAN-2025,U,,,,,,,,,,2184655,511105,,,1673550,1673550,,,76483,1,,,,
+HDFCBANK,01-JUL-2024,30-SEP-2024,20-OCT-2024,U,,,,,,,,,,2200528,518431,,,1682097,1682097,,,76308,1,,,,
+HDFCBANK,01-APR-2024,30-JUN-2024,21-JUL-2024,U,,,,,,,,,,2128258,510783,,,1617475,1617475,,,76081,1,,,,
+HDFCBANK,01-JAN-2024,31-MAR-2024,21-APR-2024,A,,,,,,,,,,1576260,-74925,,,1651185,1651185,,,75969,1,,,,
+HDFCBANK,01-OCT-2023,31-DEC-2023,16-JAN-2024,U,,,,,,,,,,1943066,305812,,,1637254,1637254,,,75925,1,,,,

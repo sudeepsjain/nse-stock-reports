@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+KOTAKBANK,01-OCT-2024,31-DEC-2024,29-JAN-2025,U,,,,,,,,,,438690,108210,,,330480,330480,,,99409,5,,,,
+KOTAKBANK,01-JUL-2024,30-SEP-2024,19-OCT-2024,U,,,,,,,,,,443886,109514,,,334372,334372,,,99406,5,,,,
+KOTAKBANK,01-APR-2024,30-JUN-2024,20-JUL-2024,U,,,,,,,,,,819553,194571,,,624982,624982,,,99398,5,,,,
+KOTAKBANK,01-JAN-2024,31-MAR-2024,04-MAY-2024,A,,,,,,,,,,519783,106453,,,413330,413330,,,99396,5,,,,
+KOTAKBANK,01-OCT-2023,31-DEC-2023,20-JAN-2024,U,,,,,,,,,,398707,98206,,,300501,300501,,,99383,5,,,,

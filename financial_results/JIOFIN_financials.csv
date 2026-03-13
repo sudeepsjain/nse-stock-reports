@@ -1,0 +1,6 @@
+symbol,from_date,to_date,filing_date,result_type,revenue,total_income,other_income,total_expenses,raw_material_cost,purchase_traded_goods,employee_cost,depreciation,other_expenses,profit_before_tax,tax_expense,current_tax,deferred_tax,net_profit,consolidated_profit,basic_eps,diluted_eps,paid_up_capital,face_value,debt_equity_ratio,interest_service_coverage,debt_service_coverage,interest_expense
+JIOFIN,01-OCT-2024,31-DEC-2024,17-JAN-2025,U,13737,14780,1043,4705,0,0,1879,311,1962,10075,2557,1540,1017,7518,7518,0.12,0.12,635314,10,,,,0
+JIOFIN,01-JUL-2024,30-SEP-2024,18-OCT-2024,U,38277,38311,34,5437,0,0,3069,312,2584,32874,2391,214,2177,30483,30483,0.48,0.48,635328,10,,,,0
+JIOFIN,01-APR-2024,30-JUN-2024,15-JUL-2024,U,13389,13389,0,3601,0,0,1604,307,1107,9788,2612,906,1706,7176,7176,0.11,0.11,635328,10,0.0,0.0,0.0,0
+JIOFIN,01-JAN-2024,31-MAR-2024,19-APR-2024,A,14051,14051,0,3650,0,0,1264,306,2080,10401,2625,3130,-505,7776,7776,0.12,0.12,635328,10,,,,0
+JIOFIN,01-OCT-2023,31-DEC-2023,15-JAN-2024,U,13408,13408,0,3634,0,0,1442,309,1883,9774,2726,2986,-260,7048,7048,0.11,0.11,635328,10,0.0,0.0,0.0,0
